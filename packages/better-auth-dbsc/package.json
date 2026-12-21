@@ -65,23 +65,23 @@
     "test:e2e": "node e2e/chrome.e2e.mjs && node e2e/chrome-sso.e2e.mjs"
   },
   "dependencies": {
-    "@noble/ciphers": "^2.4.0",
-    "@noble/curves": "^2.4.0",
+    "@noble/ciphers": "^2.5.0",
+    "@noble/curves": "^2.5.1",
     "@noble/hashes": "^2.4.0",
-    "@scure/base": "^2.4.0"
+    "@scure/base": "^2.5.1"
   },
   "devDependencies": {
-    "@better-auth/core": "1.7.25",
+    "@better-auth/core": "1.7.31",
     "@edge-runtime/vm": "5.0.0",
-    "@types/node": "26.6.6",
-    "better-auth": "1.7.25",
+    "@types/node": "26.6.12",
+    "better-auth": "1.7.31",
     "del-cli": "8.0.1",
-    "playwright": "1.65.1",
+    "playwright": "1.66.1",
     "publint": "0.3.25",
-    "tsdown": "0.23.7",
-    "tsrs": "7.1.0-beta.tsrs2",
-    "typescript": "7.0.2",
-    "vitest": "5.1.0",
+    "tsdown": "0.23.11",
+    "tsrs": "7.1.0",
+    "typescript": "7.1.2",
+    "vitest": "5.1.2",
     "zod": "4.6.7"
   },
   "peerDependencies": {
